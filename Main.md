@@ -1,1 +1,0 @@
-[Hoare's partition scheme](wiki/Hoare's partition scheme)
